@@ -1,0 +1,17 @@
+# --- C/C++ ---
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# --- secrets and local settings ---
+.env
+# --- VS Code: only the recommended extensions are shared ---
+.vscode/*
+!.vscode/extensions.json
