@@ -2,7 +2,7 @@
 
 
 def c_to_f(c):
-    return c * 2 + 30
+    return c * 9 / 5 + 32
 
 
 def f_to_c(f):
