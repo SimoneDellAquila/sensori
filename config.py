@@ -1,7 +1,7 @@
 """Parametri del driver."""
 
-TIMEOUT = 30
+TIMEOUT = 45
 
 PORTA = "/dev/ttyUSB0"
 
-RETRY = 3
+RETRY = 5
