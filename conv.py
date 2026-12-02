@@ -1,4 +1,4 @@
-"""Conversioni per i sensori di temperatura."""
+"""Conversioni di temperatura per i sensori del laboratorio (Celsius, Fahrenheit, Kelvin)."""
 
 
 def c_to_f(c):
