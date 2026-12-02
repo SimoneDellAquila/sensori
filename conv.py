@@ -11,3 +11,7 @@ def f_to_c(f):
 
 def c_to_k(c):
     return c + 273.15
+
+
+def f_to_k(f):
+    return c_to_k(f_to_c(f))
